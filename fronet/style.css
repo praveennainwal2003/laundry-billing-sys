@@ -1,0 +1,147 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{ background:#f6f8fc; }
+
+/* NAVBAR */
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+  background:#fff;
+}
+
+.navbar nav a{
+  margin:0 15px;
+  text-decoration:none;
+  color:#444;
+}
+
+.user{
+  background:#eaf4ff;
+  padding:8px 16px;
+  border-radius:20px;
+}
+
+/* HERO */
+.hero{
+  display:flex;
+  justify-content:space-between;
+  padding:60px;
+  background:#fff;
+}
+
+.hero span{ color:#4aa3ff; }
+
+.hero button{
+  margin-top:20px;
+  padding:12px 20px;
+  background:#4aa3ff;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+}
+
+/* STATS */
+.stats{
+  display:flex;
+  justify-content:space-around;
+  background:#4aa3ff;
+  color:#fff;
+  padding:30px;
+}
+
+/* BOOKING */
+.booking{
+  display:flex;
+  gap:20px;
+  padding:50px;
+}
+
+.service-box,.cart-box{
+  background:#fff;
+  padding:25px;
+  border-radius:12px;
+  width:50%;
+}
+
+.service{
+  display:flex;
+  justify-content:space-between;
+  margin:15px 0;
+}
+
+.service button{
+  background:#eef3f8;
+  border:none;
+  padding:6px 12px;
+}
+
+.total{
+  display:flex;
+  justify-content:space-between;
+  margin:15px 0;
+}
+
+input{
+  width:100%;
+  padding:10px;
+  margin:8px 0;
+}
+
+.book-btn{
+  width:100%;
+  padding:12px;
+  background:#5b6bff;
+  color:#fff;
+  border:none;
+  border-radius:8px;
+}
+
+/* QUALITY */
+.quality{
+  display:flex;
+  justify-content:space-around;
+  padding:40px;
+  background:#fff;
+}
+
+/* NEWSLETTER */
+.newsletter{
+  background:#4aa3ff;
+  padding:40px;
+  text-align:center;
+  color:#fff;
+}
+
+.newsletter input{
+  width:200px;
+  margin:10px;
+}
+
+/* FOOTER */
+footer{
+  display:flex;
+  justify-content:space-around;
+  padding:40px;
+  background:#fff;
+}
+/* HERO IMAGE FIX */
+.hero-right img{
+  width: 420px;        /* medium size */
+  max-width: 100%;     /* responsive */
+  height: auto;        /* image distort na ho */
+  object-fit: contain; /* image properly fit */
+}
+
+/* optional: hero right center align */
+.hero-right{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

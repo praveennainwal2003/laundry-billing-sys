@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Laundry Services</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">Logo</div>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">About Us</a>
+    <a href="#">Contact Us</a>
+  </nav>
+  <div class="user">Username</div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <h1>
+      Revitalize Your Clothes with Expert <br>
+      <span>Laundry Services!</span>
+    </h1>
+    <p>
+      From premium dry cleaning to swift wash and fold,
+      we deliver care and convenience.
+    </p>
+    <button onclick="scrollToBooking()">Book a service today!</button>
+  </div>
+
+  <div class="hero-right">
+    <img src="https://img.freepik.com/premium-vector/laundry-cartoon-vector-white-background_889056-59376.jpg?w=2000">
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section class="stats">
+  <div><h2>15+</h2><p>Laundry Services</p></div>
+  <div><h2>240+</h2><p>Happy Customers</p></div>
+  <div><h2>2+</h2><p>Yrs Experience</p></div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+
+  <!-- LEFT -->
+  <div class="service-box">
+    <h3>Our Services</h3>
+    <p class="hint">Click On The Add To Cart Button To Add The Services To Your Cart</p>
+
+    <div class="service"><span>Dry Cleaning</span><b>₹200</b><button onclick="addItem('Dry Cleaning',200)">Add Item</button></div>
+    <div class="service"><span>Wash & Fold</span><b>₹100</b><button onclick="addItem('Wash & Fold',100)">Add Item</button></div>
+    <div class="service"><span>Ironing</span><b>₹30</b><button onclick="addItem('Ironing',30)">Add Item</button></div>
+    <div class="service"><span>Stain Removal</span><b>₹500</b><button onclick="addItem('Stain Removal',500)">Add Item</button></div>
+    <div class="service"><span>Leather & Suede Cleaning</span><b>₹999</b><button onclick="addItem('Leather & Suede',999)">Add Item</button></div>
+
+    <p class="note">ℹ Add the items to the cart and book now</p>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="cart-box">
+    <h3>Added Items</h3>
+
+    <table id="cart"></table>
+
+    <div class="total">
+      <span>Total Amount</span>
+      <b>₹<span id="total">0</span></b>
+    </div>
+
+    <h3>Book Now</h3>
+    <input id="name" placeholder="Full Name">
+    <input id="email" placeholder="Email ID">
+    <input id="phone" placeholder="Phone Number">
+
+    <button class="book-btn" onclick="bookNow()">Book now</button>
+    <p id="msg"></p>
+  </div>
+
+</section>
+
+<!-- QUALITY -->
+<section class="quality">
+  <div><h4>Premium Services</h4><p>Top quality laundry care</p></div>
+  <div><h4>Quick Support</h4><p>Always available</p></div>
+  <div><h4>Hassle Free Delivery</h4><p>Pickup & drop</p></div>
+  <div><h4>Affordable Prices</h4><p>Best value</p></div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <h2>Subscribe to our newsletter.</h2>
+  <input placeholder="Full name">
+  <input placeholder="Email">
+  <button>Subscribe</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <h3>Logo</h3>
+    <p>Lorem Ipsum dolor sit amet.</p>
+  </div>
+  <div>
+    <h4>Important Links</h4>
+    <p>About us</p>
+    <p>Privacy Policy</p>
+    <p>Terms of use</p>
+  </div>
+  <div>
+    <h4>Contact</h4>
+    <p>mail@site.com</p>
+    <p>+91 91234 56780</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
